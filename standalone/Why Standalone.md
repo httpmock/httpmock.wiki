@@ -12,7 +12,7 @@ Here are the reasons why you might need standalone mode:
 In summary, standalone mode provides the flexibility to run a mock server independently, catering to a wider range of use cases beyond traditional test functions. It enables integration testing, API development and debugging, testing in microservices or distributed systems, service virtualization, and load testing. By decoupling the mock server from specific test functions, standalone mode empowers you to simulate and test interactions with various applications and services in a controlled and efficient manner.
 
 ## What are the changes that are required to use the standalone mode?
-The only difference when using the standalone mode compare to library usage is how the connection to the mock server is
+The only difference when using the standalone mode compared to library usage is how the connection to the mock server is
 established. Instead of using the `MockServer::start` function to create a new mock server instance, you just need to 
 use the `MockServer::connect` function to connect to your httpmock server.
 
