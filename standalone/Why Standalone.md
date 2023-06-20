@@ -1,4 +1,3 @@
-# Standalone Mode
 Standalone mode in the httpmock library allows you to run a mock server independently, outside of the context of a specific test function. This mode enables the mock server to receive HTTP requests from various applications or services, not just the test functions where a mock server is typically created.
 
 Here are the reasons why you might need standalone mode:
