@@ -19,9 +19,9 @@ use the `MockServer::connect` function to connect to your httpmock server.
 
 ## How Do I Start httpmock in Standalone Mode?
 
-There is a [Docker image](start_standalone_server.md) that you can use to start your own httpmock server in standalone mode. 
+There is a [Docker image](Start Standalone Server.md) that you can use to start your own httpmock server in standalone mode. 
 You can then let your tests connect to this server (see example below). There is also the possibility to and run your own standalone httpmock 
-binary (see [here](start_standalone_server.md)).
+binary (see [here](Start Standalone Server.md)).
 
 ## Example test using Standalone Mode
 ```rust
@@ -55,7 +55,7 @@ fn standalone_test() {
 ```
 
 ## Detailed Instructions
-1. Start the standalone mock server by either using a [Docker image](start_standalone_server.md) or [running a httpmock standalone binary](start_standalone_server.md).
+1. Start the standalone mock server by either using a [Docker image](Start Standalone Server.md) or [running a httpmock standalone binary](Start Standalone Server.md).
 2. Connect to the standalone server:
     * Instead of starting a new `MockServer` instance using `start()`, you can connect to the existing standalone server. 
     * You can use `MockServer::connect("localhost:5000")` method to establish a connection with the standalone server.
@@ -65,12 +65,12 @@ fn standalone_test() {
     * The then closure defines the response behavior, including the desired HTTP status code, response body, or headers.
 4. Send HTTP requests to the standalone server
 5. Assert and validate:
-    * After sending the HTTP request, you can perform assertions to [verify that the expected behavior](../library_usage/getting_started.md) was triggered.
-    * Use the [assert methods](../library_usage/getting_started.md) to validate the response status code, headers, or body.
+    * After sending the HTTP request, you can perform assertions to [verify that the expected behavior](../library_usage/Getting Started.md) was triggered.
+    * Use the [assert methods](../library_usage/Getting Started.md) to validate the response status code, headers, or body.
     * You can also use the assert methods on the mock instance to ensure that the mock expectations were met.
 
 Note: In the provided code, there are additional examples of using the standalone mode, 
-[limitations and unsupported features](standalone_limitations.md). To gain a better understanding and cater to
+[limitations and unsupported features](Standalone Mode Limitations.md). To gain a better understanding and cater to
 your specific requirements, you can refer to the tests conducted by 
 [httpmocks own tests](https://github.com/alexliesenfeld/httpmock/tree/master/tests). These tests showcase various 
 scenarios that can be modified and applied according to your needs.

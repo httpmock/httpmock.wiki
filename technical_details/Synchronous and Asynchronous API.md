@@ -10,7 +10,7 @@
 * [Starting Multiple Servers](library_usage/starting_multiple_servers.md)
 
 # Technical Details
-* [Synchronous and asynchronous API](synchronous_ans_asynchronous_api.md)
+* [Synchronous and asynchronous API](Synchronous and Asynchronous API.md)
 * [How Request Matching Works](page3.md)
 * [Test Execution, Parallelism and Resource Usage](page3.md)
 
