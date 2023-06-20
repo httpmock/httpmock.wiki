@@ -8,7 +8,7 @@
 * [Starting Multiple Servers](library_usage/starting_multiple_servers.md)
 
 # Standalone Mode
-* [Why Standalone?](standalone/why_standalone.md)
+* [Why Standalone?](standalone/Why Standalone.md)
 * [Static Mocks using YAML files](standalone/static_mocks_yaml_files.md)
 * [Limitations of the Standalone Mode](standalone/standalone_limitations.md)
 
