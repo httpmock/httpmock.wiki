@@ -1,6 +1,7 @@
 # Basics
-* [Getting Started](library_usage/getting_started.md)
-* [Deleting Mocks](library_usage/deleting_mocks.md)
+[Getting Started](library_usage/getting_started.md)
+[Deleting Mocks](library_usage/deleting_mocks.md)
+
 * [Custom Request Matcher](library_usage/custom_request_matcher.md)
 * [Simulating Network Latency](library_usage/simulating_network_latency.md)
 * [Matching JSON](library_usage/matching_json.md)
